@@ -1,0 +1,37 @@
+{
+ "label": "mgb2",
+ "overall": {
+  "clips": 216,
+  "exact": 0.912,
+  "hit": 0.963,
+  "wer": 0.0602,
+  "first_partial_s": 0.212,
+  "rtf": 0.268
+ },
+ "by_condition": {
+  "normal": {
+   "clips": 72,
+   "exact": 0.9167,
+   "hit": 0.9722,
+   "wer": 0.0486,
+   "first_partial_s": 0.219,
+   "rtf": 0.268
+  },
+  "noisy": {
+   "clips": 72,
+   "exact": 0.9306,
+   "hit": 0.9722,
+   "wer": 0.0486,
+   "first_partial_s": 0.208,
+   "rtf": 0.269
+  },
+  "quiet": {
+   "clips": 72,
+   "exact": 0.8889,
+   "hit": 0.9444,
+   "wer": 0.0833,
+   "first_partial_s": 0.21,
+   "rtf": 0.267
+  }
+ }
+}
