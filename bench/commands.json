@@ -1,0 +1,30 @@
+{
+  "set": "asifa-commands-v1",
+  "note": "Fixed voice-command set for the Asifat Al-Muharakat offline Arabic ASR bench. Derived from the game's own command vocabulary strings (standalone command words and short command phrases found in the app resources and the radio engine). Do not edit existing entries; add new ones in a new set version so past comparisons stay comparable.",
+  "commands": [
+    "هجوم",
+    "هجوم شامل",
+    "دفاع",
+    "دفاع جوي",
+    "انسحاب",
+    "انسحاب تكتيكي",
+    "تقدم",
+    "تقدم سريع",
+    "تراجع",
+    "قصف",
+    "قصف جوي",
+    "قصف مدفعي",
+    "اضرب الهدف",
+    "أطلق صاروخ",
+    "صواريخ",
+    "مدفعية",
+    "دبابة",
+    "طائرة",
+    "قاعدة",
+    "أسطول",
+    "هدف جديد",
+    "إلغاء الأمر",
+    "تأكيد",
+    "توقف"
+  ]
+}
