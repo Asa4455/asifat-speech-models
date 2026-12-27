@@ -1,0 +1,47 @@
+{
+  "schema": "asifat-speech-model/1",
+  "runtime": "vosk",
+  "language": "ar",
+  "dialect": "MSA",
+  "updated": "2026-12-27",
+  "bench_set": "asifa-commands-v1",
+  "latest": {
+    "id": "vosk-ar-mgb2-0.4+asifa.1",
+    "version": 1,
+    "family": "vosk-model-ar-mgb2",
+    "model_version": "0.4",
+    "file": "vosk-model-ar-mgb2-0.4.zip",
+    "url": "https://github.com/Asa4455/asifat-speech-models/releases/download/speech-model-v1/vosk-model-ar-mgb2-0.4.zip",
+    "release_tag": "speech-model-v1",
+    "size_bytes": 333241610,
+    "unpacked_bytes": 698224347,
+    "sha256": "357469ae1bb4d7a3810c9cd6b86d33bc135898dfc134e6df8bc2ddd28c5fe77a",
+    "license": "Apache-2.0",
+    "source": "https://alphacephei.com/vosk/models/vosk-model-ar-mgb2-0.4.zip",
+    "published": "2026-12-27",
+    "notes_ar": "نموذج التعرف على الكلام العربي (فصحى) يعمل بدون إنترنت داخل اللعبة. بعد تنزيله تقدر تعطي أوامرك بالصوت في تبويب اللاسلكي بدون شبكة. حجم التنزيل 318 ميجابايت، ويشغل 666 ميجابايت على الجهاز بعد فك الضغط.",
+    "bench": {
+      "clips": 216,
+      "command_hit_rate": 0.963,
+      "exact_rate": 0.912,
+      "wer": 0.0602,
+      "first_partial_s": 0.212,
+      "rtf": 0.268,
+      "by_condition": {
+        "normal": {
+          "command_hit_rate": 0.9722,
+          "wer": 0.0486
+        },
+        "noisy": {
+          "command_hit_rate": 0.9722,
+          "wer": 0.0486
+        },
+        "quiet": {
+          "command_hit_rate": 0.9444,
+          "wer": 0.0833
+        }
+      }
+    }
+  },
+  "history": []
+}
