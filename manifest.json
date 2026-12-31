@@ -3,7 +3,7 @@
   "runtime": "vosk",
   "language": "ar",
   "dialect": "MSA",
-  "updated": "2026-12-27",
+  "updated": "2026-12-31",
   "bench_set": "asifa-commands-v1",
   "latest": {
     "id": "vosk-ar-mgb2-0.4+asifa.1",
@@ -11,7 +11,7 @@
     "family": "vosk-model-ar-mgb2",
     "model_version": "0.4",
     "file": "vosk-model-ar-mgb2-0.4.zip",
-    "url": "https://github.com/Asa4455/asifat-speech-models/releases/download/speech-model-v1/vosk-model-ar-mgb2-0.4.zip",
+    "url": "https://github.com/Asa4455/asifat-al-muharakat/releases/download/models-ar-v1/vosk-model-ar-mgb2-0.4.zip",
     "release_tag": "speech-model-v1",
     "size_bytes": 333241610,
     "unpacked_bytes": 698224347,
@@ -41,7 +41,9 @@
           "wer": 0.0833
         }
       }
-    }
+    },
+    "mirror_url": "https://github.com/Asa4455/asifat-speech-models/releases/download/speech-model-v1/vosk-model-ar-mgb2-0.4.zip",
+    "served_from": "Asifat Al-Muharakat release models-ar-v1 (the URL the game server manifest points at)"
   },
   "history": []
 }
